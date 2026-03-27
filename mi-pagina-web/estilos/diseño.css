@@ -1,0 +1,110 @@
+body {
+    background-image: url(../imagen/42.jpg);
+}
+
+.contenedor {
+    text-align: center;
+}
+
+
+h1 {
+    font-size: 8vmin;
+    background-image: url("../imagen/splash.jpg");
+    text-align: center;
+    border-style: dashed;
+    padding: 30px;
+    color: rgb(98, 6, 218);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: fit-content;
+    display: flex;
+    margin: auto;
+    text-decoration: overline;
+    text-shadow: 4px 4px rgb(38, 33, 99);
+    /*2px de sombra horizontal y vertical*/
+    /*text-shadow: 2px 2px 5px red; /* efecto de 5px de desenfoque */
+}
+
+p {
+    font-size: 4vmin;
+    background-image: url("../imagen/papel.jpg");
+    border-style: solid;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 30px;
+    color: darkblue;
+    width: fit-content;
+    display: flex;
+    text-align: center;
+
+}
+
+h3 {
+    font-size: 5vmin;
+    background-color: rgb(241, 241, 200);
+    background-image: url("../imagen/papel.jpg");
+    border-style: double;
+    padding: 20px;
+    text-align: center;
+    color: rgba(254, 255, 221, 0.993);
+    font-family: cursive;
+    width: fit-content;
+    display: flex;
+    margin: auto;
+    font-weight: 200;
+    text-shadow: 2px 2px rgb(38, 95, 105);
+    /*2px de sombra horizontal y vertical*/
+    /*text-shadow: 2px 2px 5px red; /* efecto de 5px de desenfoque */
+    word-spacing: 10px;
+    text-decoration: underline;
+    font-weight: 100;
+}
+
+ol {
+    font-size: 5vmin;
+    background-image: url("../imagen/papel.jpg");
+    padding: 30px;
+    color: rgb(0, 38, 161);
+    width: fit-content;
+    border-style: dashed;
+    margin: auto;
+
+}
+
+a {
+    font-size: 3vmin;
+    background-image: url("../imagen/papel.jpg");
+    padding: 5px;
+    color: rgb(0, 17, 75);
+    width: fit-content;
+    border-style: double;
+    margin: auto;
+}
+
+table {
+    font-size: 3vmin;
+    background-image: url("../imagen/papel.jpg");
+    padding: 5px;
+    color: rgb(0, 17, 75);
+    width: fit-content;
+    border-style: double;
+    margin: auto;
+}
+
+caption {
+    font-size: 3vmin;
+    background-image: url("../imagen/papel.jpg");
+    padding: 5px;
+    color: rgb(0, 17, 75);
+    width: fit-content;
+    border-style: double;
+    margin: auto;
+}
+
+ul {
+    font-size: 3vmin;
+    background-image: url("../imagen/papel.jpg");
+    padding: 5px;
+    color: rgb(0, 17, 75);
+    width: fit-content;
+    border-style: double;
+}
+
